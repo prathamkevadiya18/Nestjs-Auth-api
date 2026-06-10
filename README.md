@@ -190,9 +190,6 @@ This project is **UNLICENSED** — for personal/educational use.
 
 ---
 
-## 👤 Author
-
-**Preneel**
 
 ---
 
